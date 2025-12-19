@@ -1,0 +1,12 @@
+The plan for the project:
+We have a spaceship which we will control
+The ship is in the middle of the lower part of the screen
+We can move the ship left right, using the arrow keys
+we will use space(key) for fire
+When the game starts the alien fleet will be at the top part of the screen
+The alien fleet moves from left to right and it moves down on us
+The player has to destroy all the ships in the fleet
+if the alien ship moves to the bottom of the screen or hits our ship we lose.
+if the player destorys the entire fleet, then we move to the next level, and the diffculty increases.
+in the game we have a scoreboard, a number of lives the player has, the level of the game.
+for the betterment of the game we will add things like music and noises.
